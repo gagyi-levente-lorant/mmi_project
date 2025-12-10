@@ -31,7 +31,7 @@ class EmotionNode(Node):
         self.image_pub = self.create_publisher(Image, 'emotion_image', 10)
 
         # Setup serial connection to Arduino
-        port = '/dev/ttyACM0'      # adjust as needed, e.g. /dev/ttyUSB0
+        port = '/dev/ttyACM1'      # adjust as needed, e.g. /dev/ttyUSB0
         baudrate = 9600            # must match Serial.begin(9600) on Arduino
         try:
             self.ser = serial.Serial(port, baudrate=baudrate, timeout=0.1)

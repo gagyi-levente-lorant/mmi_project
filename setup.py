@@ -29,6 +29,7 @@ setup(
             'arduino_publisher = mmi_project.arduino_publisher:main',
             'emotion_recognition = mmi_project.emotion_recognition:main',
             'happy_sound = mmi_project.sound_on_happy:main',
+            'command_game = mmi_project.command_game:main',
         ],
     },
 )
